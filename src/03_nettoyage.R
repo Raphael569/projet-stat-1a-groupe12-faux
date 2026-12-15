@@ -27,3 +27,13 @@ loto <- loto |>
     -...50,
     -contains("codes_gagnants")
   )
+
+
+# Export du dataframe dans S3
+aws.s3::s3write_using(
+  loto,
+  FUN = readr::write_csv,
+  object = "diffusion/projet/input/loto.csv",
+  bucket = "raphael56",
+  opts = list("region" = "")
+)
