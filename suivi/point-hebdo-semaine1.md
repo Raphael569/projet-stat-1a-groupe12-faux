@@ -1,8 +1,3 @@
----
-title: "point-hebdo-semaine1"
-output: html_document
----
-
 # Point Hebdo - Projet Picsou
 
 Date : Mardi 15 décembre 2026
