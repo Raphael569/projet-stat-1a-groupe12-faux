@@ -25,5 +25,5 @@ loto <- loto |>
     -numero_7,
     -devise,
     -...50,
-    -codes_gagnants
+    -contains("codes_gagnants")
   )
