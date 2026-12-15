@@ -1,9 +1,10 @@
 library(aws.s3)
+library(readr)
 
-bucket_name <- "donnees-insee"
-file_path <- "diffusion/GEOGRAPHIE/2019/COG_COMMUNE.csv"
+bucket_name <- "raphael56"
+file_path <- "diffusion/projet/input/loto_201911.csv"
 
-communes <- aws.s3::s3read_using(
+loto_raw <- aws.s3::s3read_using(
   FUN = readr::read_delim,
   delim = ";",
   object = file_path,
