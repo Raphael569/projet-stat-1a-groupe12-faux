@@ -11,3 +11,19 @@ loto <- loto_raw |>
 ?stringr::str_trim()
 
 loto$jour_de_tirage <- stringr::str_trim(loto$jour_de_tirage, side ="both")
+#correction
+#loto |> 
+#  mutate(jour_de_tirage = str_strim(jour_de_tirage))
+
+#vérification
+loto |> count(jour_de_tirage)
+
+loto <- loto |>
+  select(
+    -contains("second_tirage"),
+    -date_de_forclusion,
+    -numero_7,
+    -devise,
+    -...50,
+    -codes_gagnants
+  )
